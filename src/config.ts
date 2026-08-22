@@ -62,7 +62,7 @@ export const AUTHOR_INFO = {
 // Navigation menu items
 export const NAV_ITEMS = [
   { href: "/", label: "Home" },
-  { href: "/blog", label: "Blog" },
-  { href: "/portfolio", label: "Portfolio" },
-  { href: "/about", label: "About" },
+  { href: "//blog", label: "Blog" },
+  { href: "//portfolio", label: "Portfolio" },
+  { href: "//about", label: "About" },
 ];
