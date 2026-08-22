@@ -6,18 +6,18 @@
 
 export const SITE_CONFIG = {
   // Basic site information
-  title: "My Blog",
-  description: "A modern blog built with Astro",
-  author: "amirdaraee",
-  email: "amirdaraee@gmail.com",
+  title: "WIP - djblackberry64",
+  description: "A blog about my projects and thoughts",
+  author: "djblackberry64",
+  email: "djblackberry64contribute@gmail.com",
 
   // Social media links
   // Remove or leave empty any platforms you don't use
   socialLinks: {
-    github: "amirdaraee",
-    twitter: "amirdaraee",
-    linkedin: "amirdaraee",
+    github: "https://github.com/djblackberry64",
+    twitter: "https://x.com/djblackberry64",
     youtube: "", // Leave empty if not used
+    discord: "https://discord.com/invite/h24Szhf2tN",
   },
 
   // Analytics
@@ -31,7 +31,7 @@ export const SITE_CONFIG = {
 
   // Site URL (used for canonical URLs and SEO)
   // Update this with your production URL
-  siteUrl: "https://amirdaraee.github.io/astro-pulsar",
+  siteUrl: "https://djblackberry.github.io/wip-blog",
 
   // Default meta image for social sharing
   // Place your image in the public folder
@@ -45,7 +45,7 @@ export const SITE_CONFIG = {
     darkMode: true,
     analytics: true,
     sitemap: true,
-  }
+  },
 };
 
 // Author information for structured data
