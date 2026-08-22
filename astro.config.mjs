@@ -9,7 +9,7 @@ export default defineConfig({
 
   // Set base path when deploying to a subdirectory (e.g. GitHub Pages project site)
   // Can be overridden via ASTRO_BASE env var; always normalized to end with '/'
-  base: "/wip-blog",
+  base: "/wip-blog/",
 
   integrations: [sitemap()],
   vite: {

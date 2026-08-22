@@ -27,7 +27,7 @@ export async function getStaticPaths() {
 
 const { post, prev, next } = Astro.props;
 const { Content } = await render(post);
-const minutes = readingTime(post.body ?? '');
+const minutes = readingTime(post.body || '');
 
 // Structured Data for SEO
 const structuredData = {
