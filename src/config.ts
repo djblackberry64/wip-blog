@@ -16,6 +16,7 @@ export const SITE_CONFIG = {
   socialLinks: {
     github: "https://github.com/djblackberry64",
     twitter: "https://x.com/djblackberry64",
+    linkedin: "",
     youtube: "", // Leave empty if not used
     discord: "https://discord.com/invite/h24Szhf2tN",
   },
